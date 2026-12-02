@@ -98,7 +98,6 @@ def main():
     #opening wlist as a file and interpretting functions
 
     wfile = open(args.wordlist, "r")
-    
     if args.mode.lower() == "httpresp":
         httpresp_scan(wfile, args.url, args)
     elif args.mode.lower() == "httplength":
@@ -121,3 +120,4 @@ if __name__=="__main__":
         print("\nDid you mean to exit? Exiting now...")
         print("\n".join(results))
         exit()
+
